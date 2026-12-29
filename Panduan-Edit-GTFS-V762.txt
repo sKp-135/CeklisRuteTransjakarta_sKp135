@@ -1,0 +1,288 @@
+PANDUAN EDIT PETA RUTE TRANSJAKARTA + CEKLIS RUTE TRANSJAKARTA
+Dibuat 30 Des 2026, berdasarkan Peta V761 / ceklis v46, GTFS Transjakarta Nov 2026 (file_gtfs.zip, data 2026-11-20).
+Catatan ini ditanam di HTML peta dan HTML ceklis. Baca dulu sebelum edit kalau ada GTFS baru.
+
+ATURAN UTAMA
+1. Sumber kebenaran hanya GTFS ori: routes.txt, trips.txt, stop_times.txt, stops.txt, shapes.txt, calendar.txt. Jangan nambah halte dari internet.
+2. Tiap rute HANYA boleh 2 arah (arah 1 dan arah 2) atau 1 arah. Tidak boleh lebih dari 2 arah/varian, walaupun GTFS ori punya banyak trip/shape.
+3. Penyederhanaan: dari banyak trip/shape di GTFS ori dipilih/digabung jadi maksimal 2 arah. Trip loop (L) dipotong di satu halte potong jadi arah 1 dan arah 2. Trip R (balik) dipakai buat nentuin halte potong/awal arah 2 kalau ada.
+4. Istilahnya arah 1 / arah 2, bukan varian. Nama rute JakLingko/Mikrotrans asli jangan diubah.
+5. Halte nama sama dalam 150 meter digabung jadi satu.
+6. Tiap edit: salin file dulu (jangan edit original), naikkan badge versi di panel biru + Info, update tanggal Info ke hari edit, nama file pakai versi + perubahan singkat pakai tanda hubung.
+7. Ceklis harus selalu sinkron sama peta: kode, nama, arah 1/2 awal-akhir, jumlah halte, hari layanan.
+8. Kalau GTFS baru keluar: bandingkan tiap rute di daftar bawah ini lawan GTFS baru, lalu laporkan yang berubah formatnya: KODE berubah dari ... jadi ... (awal/akhir/jumlah halte/hari/kategori), rute baru, rute hilang.
+
+TOTAL SEKARANG: 238 rute = 226 dua arah + 12 satu arah.
+- BRT: 31 rute (30 dua arah, 1 satu arah)
+- Angkutan Umum Integrasi: 64 rute (57 dua arah, 7 satu arah)
+- Mikrotrans: 98 rute (97 dua arah, 1 satu arah)
+- Transjabodetabek: 18 rute (18 dua arah, 0 satu arah)
+- Rusun: 14 rute (14 dua arah, 0 satu arah)
+- Royaltrans: 10 rute (10 dua arah, 0 satu arah)
+- Bus Wisata: 3 rute (0 dua arah, 3 satu arah)
+Hari layanan: Setiap hari 220, Hari kerja (Senin-Jumat) 15, Sabtu-Minggu/libur 2, Minggu saja 1.
+
+RUTE 1 ARAH (12): 9ST, 4C, 7D, 7R, 7T, 7U, 7V, 7W, JAK.09, BW1, BW2, BW4
+Sisanya 226 rute semuanya 2 arah.
+
+RUTE YANG DIHAPUS / TIDAK DIPAKAI
+- S12R, S14R, S31R dihapus dari peta dan ceklis karena sudah tidak dipakai. Ini yang belakangnya R yang dimaksud.
+- Bukan semua R dihapus: 1R, 7R, 11R masih ada dan masih dipakai, jangan dihapus.
+
+CATATAN KHUSUS
+- JAK.76 di GTFS Nov 2026 masih Industri Raya - ASMI (ujung ASMI 2). Per 19 Des 2026 diperpanjang ke Pulo Gadung 5 (Industri Raya - Pulo Gadung). Belum diubah di peta, tunggu GTFS baru lalu perbaiki.
+- JAK.73 halte sempat kosong, sudah diisi dari GTFS ori, motong di Sbr. Jln. Cibubur Indah V.
+
+DAFTAR SEMUA RUTE: kode | nama | arah 1 awal -> akhir (jumlah halte) | arah 2 awal -> akhir (jumlah halte) | hari
+
+[BRT] 31 rute
+1 | Blok M - Kota | Arah 1: Blok M → Kali Besar (20 halte) · Setiap hari | Arah 2: Kali Besar → Blok M (22 halte) · Setiap hari
+2 | Pulo Gadung - Monumen Nasional | Arah 1: Pulo Gadung → Monumen Nasional (20 halte) · Setiap hari | Arah 2: Monumen Nasional → Pulo Gadung (16 halte) · Setiap hari
+2A | Pulo Gadung - Rawa Buaya via Balai Kota | Arah 1: Pulo Gadung → Rawa Buaya (24 halte) · Setiap hari | Arah 2: Rawa Buaya → Pulo Gadung (25 halte) · Setiap hari
+3 | Kalideres - Monumen Nasional via Veteran | Arah 1: Kalideres → Monumen Nasional (14 halte) · Setiap hari | Arah 2: Monumen Nasional → Kalideres (14 halte) · Setiap hari
+3F | Kalideres - Senayan Bank Jakarta | Arah 1: Kalideres → Senayan Bank Jakarta (17 halte) · Setiap hari | Arah 2: Senayan Bank Jakarta → Kalideres (16 halte) · Setiap hari
+3H | Damai - Kota | Arah 1: Damai → Kota (13 halte) · Setiap hari | Arah 2: Kota → Damai (11 halte) · Setiap hari
+4 | Pulo Gadung - Galunggung | Arah 1: Pulo Gadung → Galunggung (19 halte) · Setiap hari | Arah 2: Galunggung → Pulo Gadung (17 halte) · Setiap hari
+4D | Pulo Gadung - Kuningan | Arah 1: Pulo Gadung → Patra Kuningan (24 halte) · Setiap hari | Arah 2: Patra Kuningan → Pulo Gadung (21 halte) · Setiap hari
+5 | Kampung Melayu - Ancol | Arah 1: Kampung Melayu → Ancol (16 halte) · Setiap hari | Arah 2: Ancol → Kampung Melayu (18 halte) · Setiap hari
+5C | Cililitan - Juanda | Arah 1: Cililitan → Juanda (21 halte) · Setiap hari | Arah 2: Juanda → PGC (20 halte) · Setiap hari
+6 | Ragunan - Galunggung | Arah 1: Ragunan → Galunggung (19 halte) · Setiap hari | Arah 2: Galunggung → Ragunan (18 halte) · Setiap hari
+6A | Ragunan - Balai Kota via Kuningan | Arah 1: Ragunan → Balai Kota (21 halte) · Setiap hari | Arah 2: Balai Kota → Ragunan (21 halte) · Setiap hari
+6B | Ragunan - Balai Kota via Semanggi | Arah 1: Ragunan → Balai Kota (20 halte) · Setiap hari | Arah 2: Balai Kota → Ragunan (19 halte) · Setiap hari
+6V | Ragunan - Senayan Bank Jakarta | Arah 1: Ragunan → Senayan Bank Jakarta (16 halte) · Setiap hari | Arah 2: Senayan Bank Jakarta → Ragunan (17 halte) · Setiap hari
+7 | Kampung Rambutan - Kampung Melayu | Arah 1: Kampung Rambutan → Kampung Melayu (14 halte) · Setiap hari | Arah 2: Kampung Melayu → Kampung Rambutan (14 halte) · Setiap hari
+7F | Kampung Rambutan - Juanda via Cempaka Putih | Arah 1: Kampung Rambutan → Juanda (22 halte) · Setiap hari | Arah 2: Juanda → Kampung Rambutan (18 halte) · Setiap hari
+8 | Lebak Bulus - Pasar Baru | Arah 1: Lebak Bulus → Pasar Baru (26 halte) · Setiap hari | Arah 2: Pasar Baru → Lebak Bulus (24 halte) · Setiap hari
+9 | Pinang Ranti - Pluit | Arah 1: Pinang Ranti → Pluit (26 halte) · Setiap hari | Arah 2: Pluit → Pinang Ranti (26 halte) · Setiap hari
+9A | Cililitan - Grogol | Arah 1: Cililitan → Grogol Reformasi (19 halte) · Setiap hari | Arah 2: Grogol Reformasi → Cililitan (19 halte) · Setiap hari
+9C | Pinang Ranti - Bundaran Senayan | Arah 1: Pinang Ranti → Bundaran Senayan (15 halte) · Setiap hari | Arah 2: Bundaran Senayan → Pinang Ranti (16 halte) · Setiap hari
+9N | Pinang Ranti - Simpang Cawang | Arah 1: Pinang Ranti → Simpang Cawang (4 halte) · Sabtu-Minggu/libur | Arah 2: Simpang Cawang → Pinang Ranti (4 halte) · Sabtu-Minggu/libur
+9ST | Grogol Reformasi - Roxy | Arah 1: Grogol Reformasi → Grogol Reformasi (7 halte) · Setiap hari
+10 | Tanjung Priok - PGC | Arah 1: Tanjung Priok → PGC (22 halte) · Setiap hari | Arah 2: PGC → Tanjung Priok (22 halte) · Setiap hari
+10H | Tanjung Priok - Bundaran Senayan | Arah 1: Tanjung Priok → Bundaran Senayan (16 halte) · Setiap hari | Arah 2: Bundaran Senayan → Tanjung Priok (16 halte) · Setiap hari
+11 | Pulo Gebang - Kampung Melayu | Arah 1: Pulo Gebang → Kampung Melayu (16 halte) · Setiap hari | Arah 2: Kampung Melayu → Pulo Gebang (15 halte) · Setiap hari
+12 | Tanjung Priok - Pluit | Arah 1: Tanjung Priok → Pluit (20 halte) · Setiap hari | Arah 2: Pluit → Tanjung Priok (22 halte) · Setiap hari
+13 | Ciledug - Tegal Mampang | Arah 1: CBD Ciledug → Tegal Mampang (14 halte) · Setiap hari | Arah 2: Tegal Mampang → CBD Ciledug (13 halte) · Setiap hari
+13B | Puri Beta - Pancoran | Arah 1: Puri Beta 2 → Pancoran Arah Timur (14 halte) · Setiap hari | Arah 2: Pancoran Arah Timur → Puri Beta 2 (15 halte) · Setiap hari
+13E | Puri Beta - Flyover Kuningan | Arah 1: Puri Beta 2 → Flyover Kuningan (21 halte) · Sabtu-Minggu/libur | Arah 2: Flyover Kuningan → Puri Beta 2 (21 halte) · Sabtu-Minggu/libur
+14 | Jakarta International Stadium - Senen | Arah 1: Jakarta International Stadium → Senen Raya (9 halte) · Setiap hari | Arah 2: Senen Raya → Jakarta International Stadium (10 halte) · Setiap hari
+L13E | Puri Beta - Flyover Kuningan (Express) | Arah 1: Puri Beta 2 → Flyover Kuningan (13 halte) · Hari kerja (Senin-Jumat) | Arah 2: Flyover Kuningan → Puri Beta 2 (13 halte) · Hari kerja (Senin-Jumat)
+
+[Angkutan Umum Integrasi] 64 rute
+1A | Pantai Maju - Balai Kota | Arah 1: Pantai Maju → Balai Kota 1 (46 halte) · Setiap hari | Arah 2: Balai Kota 1 → Pantai Maju (42 halte) · Setiap hari
+1B | Stasiun Palmerah - Transport Hub Dukuh Atas | Arah 1: St. Palmerah → Transport Hub Dukuh Atas (11 halte) · Setiap hari | Arah 2: Transport Hub Dukuh Atas → St. Palmerah (13 halte) · Setiap hari
+1C | Pesanggrahan - Blok M | Arah 1: Bintaro Kodam → Blok M Jalur 2 (38 halte) · Setiap hari | Arah 2: Blok M Jalur 2 → Bintaro Kodam (41 halte) · Setiap hari
+1E | Pondok Labu - Blok M | Arah 1: Taman DDN → Blok M Jalur 3 (23 halte) · Setiap hari | Arah 2: Blok M Jalur 3 → Taman DDN (24 halte) · Setiap hari
+1F | Stasiun Palmerah - Bundaran Senayan | Arah 1: St. Palmerah → Bundaran Senayan (7 halte) · Setiap hari | Arah 2: Bundaran Senayan → St. Palmerah (7 halte) · Setiap hari
+1H | Tanah Abang - Stasiun Gondangdia | Arah 1: Transjakarta Tanah Abang 2 → St. Gondangdia 2 (9 halte) · Setiap hari | Arah 2: St. Gondangdia 2 → Transjakarta Tanah Abang 2 (18 halte) · Setiap hari
+1M | Meruya - Blok M | Arah 1: Meruya Taman Aries → Blok M Jalur 3 (51 halte) · Setiap hari | Arah 2: Blok M Jalur 3 → Meruya Taman Aries (47 halte) · Setiap hari
+1P | Senen - Blok M | Arah 1: Term. Senen → Blok M Jalur 2 (35 halte) · Setiap hari | Arah 2: Blok M Jalur 2 → Term. Senen (38 halte) · Setiap hari
+1Q | Rempoa - Blok M | Arah 1: Cempaka → Blok M Jalur 3 (26 halte) · Setiap hari | Arah 2: Blok M Jalur 3 → Cempaka (35 halte) · Setiap hari
+1R | Senen - Tanah Abang | Arah 1: Term. Senen → Transjakarta Tanah Abang 2 (25 halte) · Setiap hari | Arah 2: Transjakarta Tanah Abang 2 → Term. Senen (16 halte) · Setiap hari
+1W | Blok M - Ancol | Arah 1: Ancol → Blok M Jalur 4 (10 halte) · Setiap hari | Arah 2: Blok M Jalur 4 → Ancol (8 halte) · Setiap hari
+2B | Harapan Indah - Pulo Gadung | Arah 1: Transera Harapan Indah → Term. Pulo Gadung (25 halte) · Setiap hari | Arah 2: Term. Pulo Gadung → Transera Harapan Indah (24 halte) · Setiap hari
+2P | Stasiun Gondangdia - Pasar Senen | Arah 1: Term. Senen → Selatan St. Gondangdia (28 halte) · Setiap hari | Arah 2: Selatan St. Gondangdia → Term. Senen (14 halte) · Setiap hari
+2Q | Gondangdia - Balai Kota | Arah 1: Selatan St. Gondangdia → Perpustakaan Nasional (6 halte) · Setiap hari | Arah 2: Perpustakaan Nasional → Selatan St. Gondangdia (9 halte) · Setiap hari
+3D | Taman Kota - Penjaringan via Tubagus Angke | Arah 1: Taman Kota → Penjaringan (17 halte) · Setiap hari | Arah 2: Penjaringan → Taman Kota (35 halte) · Setiap hari
+3E | Puri Kembangan - Sentraland Cengkareng | Arah 1: Sentraland Cengkareng → Puri Kembangan (25 halte) · Setiap hari | Arah 2: Puri Kembangan → Sentraland Cengkareng (31 halte) · Setiap hari
+4B | Stasiun Manggarai - UI | Arah 1: Plaza St. Manggarai → Univ. Indonesia (52 halte) · Setiap hari | Arah 2: Univ. Indonesia → Plaza St. Manggarai (51 halte) · Setiap hari
+4C | JIEP - Bundaran Senayan | Arah 1: Komplek Pergudangan JIEP → Bundaran Senayan → Komplek Pergudangan JIEP (85 halte) · Setiap hari
+4F | Pinang Ranti - Pulo Gadung | Arah 1: Term. Pulo Gadung → Term. Pinang Ranti (50 halte) · Setiap hari | Arah 2: Term. Pinang Ranti → Term. Pulo Gadung (54 halte) · Setiap hari
+4K | Pulo Gadung - Kejaksaan Agung | Arah 1: Term. Pulo Gadung → Kejaksaan Agung (34 halte) · Setiap hari | Arah 2: Kejaksaan Agung → Term. Pulo Gadung (37 halte) · Setiap hari
+5B | Stasiun Tebet - Bidara Cina | Arah 1: St. Tebet 1 → Bidara Cina (12 halte) · Setiap hari | Arah 2: Bidara Cina → St. Tebet 1 (6 halte) · Setiap hari
+5F | Kampung Melayu - Tanah Abang | Arah 1: St. Tebet 1 → Masjid Jami Al Makmur 2 (28 halte) · Setiap hari | Arah 2: Masjid Jami Al Makmur 2 → St. Tebet 1 (27 halte) · Setiap hari
+5M | Kampung Melayu - Tanah Abang via Cikini | Arah 1: Term. Kampung Melayu 2 → Transjakarta Tanah Abang 2 (37 halte) · Setiap hari | Arah 2: Transjakarta Tanah Abang 2 → Term. Kampung Melayu 2 (30 halte) · Setiap hari
+5N | Kampung Melayu - Ragunan | Arah 1: Term. Kampung Melayu → Term. Ragunan (56 halte) · Setiap hari | Arah 2: Term. Ragunan → Term. Kampung Melayu (66 halte) · Setiap hari
+6C | Stasiun Tebet - Kuningan | Arah 1: Stasiun Tebet → Kuningan (10 halte) · Setiap hari | Arah 2: Kuningan → Stasiun Tebet (13 halte) · Setiap hari
+6D | Stasiun Tebet - Bundaran Senayan | Arah 1: Stasiun Tebet → Bundaran Senayan 1 (19 halte) · Setiap hari | Arah 2: Bundaran Senayan 1 → Stasiun Tebet (24 halte) · Setiap hari
+6H | Senen - Lebak Bulus | Arah 1: Term. Senen → Lebak Bulus (51 halte) · Setiap hari | Arah 2: Lebak Bulus → Term. Senen (39 halte) · Setiap hari
+6K | Kuningan - Karet | Arah 1: Karet Tengsin → Kuningan (16 halte) · Setiap hari | Arah 2: Kuningan → Karet Tengsin (12 halte) · Setiap hari
+6M | Stasiun Manggarai - Blok M | Arah 1: Plaza St. Manggarai → Blok M Jalur 2 (18 halte) · Setiap hari | Arah 2: Blok M Jalur 2 → Plaza St. Manggarai (18 halte) · Setiap hari
+6N | Ragunan - Blok M via Kemang | Arah 1: Term. Ragunan → Blok M Jalur 2 (31 halte) · Setiap hari | Arah 2: Blok M Jalur 2 → Term. Ragunan (26 halte) · Setiap hari
+6Q | Galunggung - Casablanca via Epicentrum Raya | Arah 1: Dukuh Atas 5 → Casablanca (13 halte) · Setiap hari | Arah 2: Casablanca → Dukuh Atas 5 (17 halte) · Setiap hari
+6T | Pasar Minggu - Velbak | Arah 1: Jln. Pakubuwono VI → Rawa Bambu (44 halte) · Setiap hari | Arah 2: Rawa Bambu → Jln. Pakubuwono VI (42 halte) · Setiap hari
+6U | Blok M - Pasar Minggu | Arah 1: Blok M Jalur 3 → Rawa Bambu (34 halte) · Setiap hari | Arah 2: Rawa Bambu → Blok M Jalur 3 (30 halte) · Setiap hari
+6W | Duren Tiga - Blok M via Bangka Raya | Arah 1: Blok M Jalur 3 → Duren Tiga (36 halte) · Setiap hari | Arah 2: Duren Tiga → Blok M Jalur 3 (27 halte) · Setiap hari
+7A | Kampung Rambutan - Lebak Bulus | Arah 1: Kampung Rambutan 1 → Lebak Bulus 1 (33 halte) · Setiap hari | Arah 2: Lebak Bulus 1 → Kampung Rambutan 1 (31 halte) · Setiap hari
+7B | Kampung Rambutan - Blok M | Arah 1: Kampung Rambutan 1 → Blok M Jalur 2 (46 halte) · Setiap hari | Arah 2: Blok M Jalur 2 → Kampung Rambutan 1 (44 halte) · Setiap hari
+7C | Cibubur - Cawang Cililitan | Arah 1: Cibubur Junction → Cawang Cililitan (2 halte) · Setiap hari | Arah 2: Cawang Cililitan → Cibubur Junction (3 halte) · Setiap hari
+7D | TMII - Pancoran | Arah 1: Kampung Rambutan 1 → Pancoran Tugu 2 → Kampung Rambutan 1 (39 halte) · Setiap hari
+7E | Kampung Rambutan - Ragunan | Arah 1: Kampung Rambutan 1 → Ragunan (24 halte) · Setiap hari | Arah 2: Ragunan → Kampung Rambutan 1 (21 halte) · Setiap hari
+7P | Pondok Kelapa - Cawang Cililitan | Arah 1: Klapa Village Pondok Kelapa → Cawang Cililitan (33 halte) · Setiap hari | Arah 2: Cawang Cililitan → Klapa Village Pondok Kelapa (35 halte) · Setiap hari
+7Q | Blok M - Cawang Cililitan | Arah 1: Blok M Jalur 2 → Cawang Cililitan (35 halte) · Setiap hari | Arah 2: Cawang Cililitan → Blok M Jalur 2 (33 halte) · Setiap hari
+7R | Cibubur - Pluit | Arah 1: Cibubur Junction → Pluit (22 halte) · Hari kerja (Senin-Jumat)
+7T | Cibubur - Tanjung Priok | Arah 1: Cibubur Junction → Tanjung Priok (20 halte) · Hari kerja (Senin-Jumat)
+7U | Cibubur - Ancol | Arah 1: Cibubur Junction → Ancol (21 halte) · Hari kerja (Senin-Jumat)
+7V | Cibubur - Kampung Rambutan | Arah 1: Cibubur Junction → Buperta Cibubur → Cibubur Junction (11 halte) · Setiap hari
+7W | Cawang - St. Kereta Cepat Halim | Arah 1: St. Kereta Cepat Halim → BKN 1 → St. Kereta Cepat Halim (12 halte) · Setiap hari
+8C | Kebayoran - Tanah Abang | Arah 1: Ps. Kebayoran Lama 1 → Transjakarta Tanah Abang 2 (30 halte) · Setiap hari | Arah 2: Transjakarta Tanah Abang 2 → Ps. Kebayoran Lama 1 (36 halte) · Setiap hari
+8D | Joglo - Blok M via Meruya Selatan | Arah 1: Blok M Jalur 3 → Joglo (57 halte) · Setiap hari | Arah 2: Joglo → Blok M Jalur 3 (27 halte) · Setiap hari
+8E | Bintaro - Blok M | Arah 1: Bintaro → Blok M Jalur 3 (34 halte) · Setiap hari | Arah 2: Blok M Jalur 3 → Bintaro (48 halte) · Setiap hari
+8K | Batusari - Grogol | Arah 1: Lapangan Bola Meruya Ilir → Grogol Reformasi (24 halte) · Setiap hari | Arah 2: Grogol Reformasi → Lapangan Bola Meruya Ilir (26 halte) · Setiap hari
+8M | Tanjung Duren - Tanah Abang | Arah 1: Transjakarta Tanah Abang 2 → Tanjung Duren Arah Timur (23 halte) · Setiap hari | Arah 2: Tanjung Duren Arah Barat → Transjakarta Tanah Abang 2 (21 halte) · Setiap hari
+8N | Kebayoran - Petamburan via Asia Afrika | Arah 1: Kebayoran → Petamburan (16 halte) · Setiap hari | Arah 2: Petamburan → Kebayoran (21 halte) · Setiap hari
+9D | Pasar Minggu - Tanah Abang | Arah 1: Transjakarta Tanah Abang 2 → Term. Pasar Minggu (47 halte) · Setiap hari | Arah 2: Term. Pasar Minggu → Transjakarta Tanah Abang 2 (47 halte) · Setiap hari
+9E | Kebayoran Lama - Jelambar | Arah 1: Kebayoran → Jelambar (18 halte) · Setiap hari | Arah 2: Jelambar → Kebayoran (23 halte) · Setiap hari
+9H | Cipedak - Pasar Minggu | Arah 1: TPU Islam Tanah Baru → Term. Pasar Minggu (45 halte) · Setiap hari | Arah 2: Term. Pasar Minggu → TPU Islam Tanah Baru (41 halte) · Setiap hari
+11D | Pulo Gebang - Pulo Gadung via PIK | Arah 1: Pulo Gebang → Term. Pulo Gadung (39 halte) · Setiap hari | Arah 2: Term. Pulo Gadung → Pulo Gebang (39 halte) · Setiap hari
+11Q | Kampung Melayu - Pulo Gebang via BKT | Arah 1: Pulo Gebang → Term. Kampung Melayu 4 (29 halte) · Setiap hari | Arah 2: Term. Kampung Melayu 4 → Pulo Gebang (29 halte) · Setiap hari
+11W | St. Klender - Pulo Gadung via JIEP | Arah 1: St. Klender 3 → Term. Pulo Gadung (28 halte) · Hari kerja (Senin-Jumat) | Arah 2: Term. Pulo Gadung → St. Klender 3 (30 halte) · Hari kerja (Senin-Jumat)
+12A | Pelabuhan Kaliadem - Kota | Arah 1: Pelabuhan Kali Adem → Kota (21 halte) · Setiap hari | Arah 2: Kota → Pelabuhan Kali Adem (19 halte) · Setiap hari
+12B | Pluit - Senen | Arah 1: Pluit 1 → Term. Senen (25 halte) · Setiap hari | Arah 2: Term. Senen → Pluit 1 (45 halte) · Setiap hari
+12P | St. LRT Pegangsaan Dua - JIS | Arah 1: St. LRT Pegangsaan Dua → Jakarta International Stadium (18 halte) · Setiap hari | Arah 2: Jakarta International Stadium → St. LRT Pegangsaan Dua (20 halte) · Setiap hari
+14A | Monumen Nasional - Jakarta International Stadium | Arah 1: Jakarta International Stadium → Monumen Nasional (13 halte) · Setiap hari | Arah 2: Monumen Nasional → Jakarta International Stadium (12 halte) · Setiap hari
+14B | Tanjung Priok - Senen via JIS | Arah 1: Term. Tj. Priok 1 → Term. Senen (36 halte) · Setiap hari | Arah 2: Term. Senen → Term. Tj. Priok 1 (39 halte) · Setiap hari
+51ST | Shuttle HBKB Ancol | Arah 1: Bundaran Senayan → Bundaran Symphony of The Sea (18 halte) · Minggu saja | Arah 2: Bundaran Symphony of The Sea → Bundaran Senayan (18 halte) · Minggu saja
+
+[Mikrotrans] 98 rute
+JAK.01 | Tanjung Priok - Plumpang | Arah 1: Term. Tj. Priok 2 → Jln. Flamboyan Berdikari (30 halte) · Setiap hari | Arah 2: Jln. Flamboyan Berdikari → Term. Tj. Priok 2 (31 halte) · Setiap hari
+JAK.02 | Kampung Melayu - Duren Sawit | Arah 1: Term. Kampung Melayu → Duren Sawit (41 halte) · Setiap hari | Arah 2: Duren Sawit → Term. Kampung Melayu (37 halte) · Setiap hari
+JAK.03 | Lebak Bulus - Andara | Arah 1: Lebak Bulus Jak Lingko → Jln. Andara Raya (28 halte) · Setiap hari | Arah 2: Jln. Andara Raya → Lebak Bulus Jak Lingko (24 halte) · Setiap hari
+JAK.04 | Grogol - Tubagus Angke | Arah 1: Term. Grogol → Simpang Tubagus Angke (27 halte) · Setiap hari | Arah 2: Simpang Tubagus Angke → Term. Grogol (22 halte) · Setiap hari
+JAK.05 | Semper - Rorotan | Arah 1: Rorotan BKT → PLN Pusat Raya Tugu (58 halte) · Setiap hari | Arah 2: PLN Pusat Raya Tugu → Rorotan BKT (45 halte) · Setiap hari
+JAK.06 | Kampung Rambutan - Pondok Gede | Arah 1: Pondok Molek → Term. Kampung Rambutan (51 halte) · Setiap hari | Arah 2: Term. Kampung Rambutan → Pondok Molek (53 halte) · Setiap hari
+JAK.07 | Tanah Abang - Grogol via Tawakal | Arah 1: Term. Grogol 2 → Transjakarta Tanah Abang 1 (33 halte) · Setiap hari | Arah 2: Transjakarta Tanah Abang 1 → Term. Grogol 2 (47 halte) · Setiap hari
+JAK.08 | Tanah Abang - Benhil via Roxy | Arah 1: Transjakarta Tanah Abang 1 → Jln. Bendungan Hilir Gg. V (44 halte) · Setiap hari | Arah 2: Jln. Bendungan Hilir Gg. V → Transjakarta Tanah Abang 1 (24 halte) · Setiap hari
+JAK.09 | Tanah Abang - Karet via Roxy | Arah 1: Transjakarta Tanah Abang 1 → Transjakarta Tanah Abang 1 (47 halte) · Setiap hari
+JAK.10 | Tanah Abang - Kota | Arah 1: Transjakarta Tanah Abang 1 → Term. Bayangan Kota Intan (38 halte) · Setiap hari | Arah 2: Term. Bayangan Kota Intan → Transjakarta Tanah Abang 1 (47 halte) · Setiap hari
+JAK.100 | Term. Pulo Gebang - Rusun Pinus Elok | Arah 1: Term. Pulo Gebang → SDN Penggilingan 09 (20 halte) · Setiap hari | Arah 2: SDN Penggilingan 09 → Term. Pulo Gebang (36 halte) · Setiap hari
+JAK.102 | Blok M - Lebak Bulus | Arah 1: Blok M Jalur 6 → Simpang Ps. Jumat (39 halte) · Setiap hari | Arah 2: Simpang Ps. Jumat → Blok M Jalur 6 (29 halte) · Setiap hari
+JAK.105 | Stasiun Tebet - Cipinang Muara | Arah 1: St. Tebet 1 → Sbr. Dirjen Anggaran (24 halte) · Setiap hari | Arah 2: Sbr. Dirjen Anggaran → St. Tebet 1 (24 halte) · Setiap hari
+JAK.106 | Term. Kampung Melayu - Term. Klender | Arah 1: Term. Klender → Term. Kampung Melayu 2 (62 halte) · Setiap hari | Arah 2: Term. Kampung Melayu 2 → Term. Klender (48 halte) · Setiap hari
+JAK.107 | Jembatan Garden - Puri Beta | Arah 1: Depo Transjakarta Pesing → BS Puri Beta 2 (54 halte) · Setiap hari | Arah 2: BS Puri Beta 2 → Depo Transjakarta Pesing (52 halte) · Setiap hari
+JAK.108 | Kramat Jati - Bambu Apus | Arah 1: SMPN 283 → Jln. Masjid Al Ihsan (29 halte) · Setiap hari | Arah 2: Jln. Masjid Al Ihsan → SMPN 283 (51 halte) · Setiap hari
+JAK.10A | Gondangdia - Cikini via Salemba Raya | Arah 1: Sbr. Goethe Institute → St. Cikini Timur (24 halte) · Setiap hari | Arah 2: St. Cikini Timur → Sbr. Goethe Institute (20 halte) · Setiap hari
+JAK.10B | Gondangdia - Cikini via Kramat Raya | Arah 1: Sbr. Goethe Institute → St. Cikini Timur (22 halte) · Setiap hari | Arah 2: St. Cikini Timur → Sbr. Goethe Institute (12 halte) · Setiap hari
+JAK.11 | Tanah Abang - Kebayoran Lama | Arah 1: Transjakarta Tanah Abang 1 → St. Kebayoran 2 (47 halte) · Setiap hari | Arah 2: St. Kebayoran 2 → Transjakarta Tanah Abang 1 (42 halte) · Setiap hari
+JAK.110A | Rusun Marunda - Terminal Terpadu Pulo Gebang | Arah 1: Rusunawa Marunda Blok D3 → Term. Pulo Gebang (62 halte) · Setiap hari | Arah 2: Term. Pulo Gebang → Rusunawa Marunda Blok D3 (74 halte) · Setiap hari
+JAK.112 | Terminal Tanah Merah - Pulo Gadung | Arah 1: Tanah Merah 2 → Pulo Gadung 5 (26 halte) · Setiap hari | Arah 2: Pulo Gadung 5 → Tanah Merah 2 (40 halte) · Setiap hari
+JAK.113 | Tanah Merdeka - Kampung Sawah | Arah 1: Tanah Merdeka 2 → Gg. Swadaya 1 F (18 halte) · Setiap hari | Arah 2: Gg. Swadaya 1 F → Tanah Merdeka 2 (44 halte) · Setiap hari
+JAK.115 | Term. Tj. Priok - Pegangsaan II IGI | Arah 1: Term. Tj. Priok 1 → Simpang Jln. Pegangsaan Dua (41 halte) · Setiap hari | Arah 2: Simpang Jln. Pegangsaan Dua → Term. Tj. Priok 1 (46 halte) · Setiap hari
+JAK.117 | Tanjung Priok - Tanah Merdeka | Arah 1: Term. Tj. Priok 1 → Term. Tanah Merdeka (29 halte) · Setiap hari | Arah 2: Term. Tanah Merdeka → Term. Tj. Priok 1 (31 halte) · Setiap hari
+JAK.118 | Waduk Papanggo - Kota Tua | Arah 1: Waduk Papanggo → Jembatan Kota Intan (43 halte) · Setiap hari | Arah 2: Jembatan Kota Intan → Waduk Papanggo (26 halte) · Setiap hari
+JAK.12 | Tanah Abang - Kebayoran Lama via Pos Pengumben | Arah 1: Transjakarta Tanah Abang 1 → St. Kebayoran 2 (59 halte) · Setiap hari | Arah 2: St. Kebayoran 2 → Transjakarta Tanah Abang 1 (58 halte) · Setiap hari
+JAK.120 | JIS - Term. Muara Angke | Arah 1: Pompa Tekan Sunter → Term. Muara Angke 2 (44 halte) · Setiap hari | Arah 2: Term. Muara Angke 2 → Pompa Tekan Sunter (45 halte) · Setiap hari
+JAK.13 | Tanah Abang - Jembatan Lima | Arah 1: Transjakarta Tanah Abang 1 → Term. Bayangan Kota Intan (44 halte) · Setiap hari | Arah 2: Term. Bayangan Kota Intan → Transjakarta Tanah Abang 1 (40 halte) · Setiap hari
+JAK.14 | Tanah Abang - Meruya | Arah 1: Transjakarta Tanah Abang 1 → Ps. Jabon Meruya (64 halte) · Setiap hari | Arah 2: Ps. Jabon Meruya → Transjakarta Tanah Abang 1 (58 halte) · Setiap hari
+JAK.15 | Terminal Tanjung Priok - Rusun Marunda | Arah 1: Rusunawa Marunda Blok D3 → Term. Tj. Priok 1 (52 halte) · Setiap hari | Arah 2: Term. Tj. Priok 1 → Rusunawa Marunda Blok D3 (55 halte) · Setiap hari
+JAK.16 | Cililitan - Condet | Arah 1: PGC Dalam → Condet Raya (30 halte) · Setiap hari | Arah 2: Condet Raya → PGC Dalam (35 halte) · Setiap hari
+JAK.17 | Senen - Pulo Gadung | Arah 1: Pulo Gadung 5 → Term. Senen (58 halte) · Setiap hari | Arah 2: Term. Senen → Pulo Gadung 4 (53 halte) · Setiap hari
+JAK.18 | Kalibata - Kuningan | Arah 1: St. Duren Kalibata → Jln. Kawi Guntur (61 halte) · Setiap hari | Arah 2: Jln. Kawi Guntur → St. Duren Kalibata (52 halte) · Setiap hari
+JAK.19 | Pinang Ranti - Kampung Rambutan | Arah 1: Term. Pinang Ranti → Term. Kampung Rambutan (55 halte) · Setiap hari | Arah 2: Term. Kampung Rambutan → Term. Pinang Ranti (56 halte) · Setiap hari
+JAK.20 | Cawang Sentral - Lubang Buaya | Arah 1: Cawang Sentral 1 → Komplek Dirgantara III Halim PK (40 halte) · Setiap hari | Arah 2: Komplek Dirgantara III Halim PK → Cawang Sentral 1 (38 halte) · Setiap hari
+JAK.21 | Cililitan - Dwikora | Arah 1: Cililitan Besar 2 → Masjid Darul Huda 1 (31 halte) · Setiap hari | Arah 2: Masjid Darul Huda 1 → Cililitan Besar 2 (33 halte) · Setiap hari
+JAK.22 | Dwikora - Halim | Arah 1: Cawang Soetoyo 1 → Lapangan Bola Danu Setiawan (18 halte) · Setiap hari | Arah 2: Lapangan Bola Danu Setiawan → Cawang Soetoyo 1 (20 halte) · Setiap hari
+JAK.23 | Senen - Pisangan Baru | Arah 1: Term. Senen → Perguruan Nurul Iman (48 halte) · Setiap hari | Arah 2: Perguruan Nurul Iman → Term. Senen (44 halte) · Setiap hari
+JAK.24 | Senen - Pulo Gadung via Kelapa Gading | Arah 1: Pulo Gadung 5 → Term. Senen (52 halte) · Setiap hari | Arah 2: Term. Senen → Pulo Gadung 5 (46 halte) · Setiap hari
+JAK.25 | Pasar Rebo - Kalisari | Arah 1: Jln. Balai Kimia → Ps. Induk 2 (57 halte) · Setiap hari | Arah 2: Ps. Induk 2 → Jln. Balai Kimia (52 halte) · Setiap hari
+JAK.26 | Rawamangun - Duren Sawit | Arah 1: Term. Rawamangun → Duren Sawit (54 halte) · Setiap hari | Arah 2: Duren Sawit → Term. Rawamangun (55 halte) · Setiap hari
+JAK.27 | Pulo Gebang - Rorotan | Arah 1: Term. Pulo Gebang → Rorotan BKT (48 halte) · Setiap hari | Arah 2: Rorotan BKT → Term. Pulo Gebang (48 halte) · Setiap hari
+JAK.28 | Pasar Rebo - St. LRT Harjamukti via Bulak Sereh | Arah 1: RSUD Pasar Rebo 2 → Gg. Iman Utara Cibubur (58 halte) · Setiap hari | Arah 2: Gg. Iman Utara Cibubur → RSUD Pasar Rebo 1 (30 halte) · Setiap hari
+JAK.29 | Tanjung Priok - Sukapura | Arah 1: Pengendapan Jln. Elang → Term. Tj. Priok 1 (50 halte) · Setiap hari | Arah 2: Term. Tj. Priok 1 → Pengendapan Jln. Elang (57 halte) · Setiap hari
+JAK.30 | Grogol - Meruya via Roxy | Arah 1: Term. Grogol → Perumahan Walikota Jakbar 2 (70 halte) · Setiap hari | Arah 2: Perumahan Walikota Jakbar 2 → Term. Grogol (56 halte) · Setiap hari
+JAK.31 | Blok M - Andara | Arah 1: Blok M Jalur 5 → Jln. H. Terin Pangkalan Jati (58 halte) · Setiap hari | Arah 2: Jln. H. Terin Pangkalan Jati → Blok M Jalur 5 (57 halte) · Setiap hari
+JAK.32 | Joglo - Lebak Bulus | Arah 1: Lebak Bulus Jak Lingko → Gg. Marang (67 halte) · Setiap hari | Arah 2: Gg. Marang → Lebak Bulus Jak Lingko (66 halte) · Setiap hari
+JAK.33 | Pulo Gadung - Kota | Arah 1: Pulo Gadung 3 → Jembatan Kota Intan (69 halte) · Setiap hari | Arah 2: Jembatan Kota Intan → Pulo Gadung 3 (78 halte) · Setiap hari
+JAK.34 | Rawamangun - Klender | Arah 1: Term. Klender → Term. Rawamangun (43 halte) · Setiap hari | Arah 2: Term. Rawamangun → Term. Klender (43 halte) · Setiap hari
+JAK.35 | Pangkalan Jati - Rawamangun | Arah 1: Pool Pangkalan Jati → Term. Rawamangun (39 halte) · Setiap hari | Arah 2: Term. Rawamangun → Pool Pangkalan Jati (30 halte) · Setiap hari
+JAK.36 | Cilangkap - Cililitan | Arah 1: UP Pajak Daerah Cipayung → PGC Dalam (43 halte) · Setiap hari | Arah 2: PGC Dalam → UP Pajak Daerah Cipayung (45 halte) · Setiap hari
+JAK.37 | Cililitan - Condet via Kayu Manis | Arah 1: PGC Dalam → Kober Balekambang (42 halte) · Setiap hari | Arah 2: Kober Balekambang → PGC Dalam (52 halte) · Setiap hari
+JAK.38 | Bulak Ringin - Kampung Rambutan | Arah 1: Jln. H. Ali Solihin Cibubur → Term. Kampung Rambutan (32 halte) · Setiap hari | Arah 2: Term. Kampung Rambutan → Jln. H. Ali Solihin Cibubur (47 halte) · Setiap hari
+JAK.39 | Kalimalang - Duren Sawit | Arah 1: Klapa Village Pondok Kelapa → Simpang Serdang Kel. I (29 halte) · Setiap hari | Arah 2: Simpang Serdang Kel. I → Klapa Village Pondok Kelapa (44 halte) · Setiap hari
+JAK.40 | Harapan Baru - Pulo Gebang via Rawa Kuning | Arah 1: Term. Pulo Gebang → Pasar Modern Harapan Indah (48 halte) · Setiap hari | Arah 2: Pasar Modern Harapan Indah → Term. Pulo Gebang (23 halte) · Setiap hari
+JAK.41 | Kampung Melayu - Pulo Gadung | Arah 1: Term. Kampung Melayu 2 → Pulo Gadung 5 (39 halte) · Setiap hari | Arah 2: Pulo Gadung 5 → Term. Kampung Melayu 2 (34 halte) · Setiap hari
+JAK.42 | Kampung Melayu - Pondok Kelapa | Arah 1: Sbr. TPU Pondok Kelapa → Term. Kampung Melayu 2 (49 halte) · Setiap hari | Arah 2: Term. Kampung Melayu 2 → Sbr. TPU Pondok Kelapa (46 halte) · Setiap hari
+JAK.43B | Tongtek - Tebet Eco Park (TEP) - Cililitan | Arah 1: Tongtek → PGC Dalam (26 halte) · Setiap hari | Arah 2: PGC Dalam → Tongtek (44 halte) · Setiap hari
+JAK.43C | Sarana Jaya - Tebet Eco Park (TEP) - Stasiun Cawang | Arah 1: Jln.Tebet Barat V → Jln. Tebet Timur Dalam VIII J (7 halte) · Setiap hari | Arah 2: Jln. Tebet Timur Dalam VIII J → Jln.Tebet Barat V (8 halte) · Setiap hari
+JAK.44 | Andara - Stasiun Universitas Pancasila | Arah 1: Jln. H. Terin Pangkalan Jati → St. Univ. Pancasila Jak Lingko (43 halte) · Setiap hari | Arah 2: St. Univ. Pancasila Jak Lingko → Jln. H. Terin Pangkalan Jati (38 halte) · Setiap hari
+JAK.45 | Lebak Bulus - Ragunan | Arah 1: Lebak Bulus Jak Lingko → Term. Ragunan (47 halte) · Setiap hari | Arah 2: Term. Ragunan → Lebak Bulus Jak Lingko (48 halte) · Setiap hari
+JAK.46 | Pasar Minggu - Jagakarsa | Arah 1: Pengendapan Moch. Kahfi II → Term. Pasar Minggu (35 halte) · Setiap hari | Arah 2: Term. Pasar Minggu → Sbr. Pengendapan Moch. Kahfi II (47 halte) · Setiap hari
+JAK.47 | Pasar Minggu - Ciganjur via KB Ragunan | Arah 1: Pengendapan Moch. Kahfi II → Term. Pasar Minggu (49 halte) · Setiap hari | Arah 2: Term. Pasar Minggu → Pengendapan Moch. Kahfi II (54 halte) · Setiap hari
+JAK.48A | Stasiun Tebet - Karet | Arah 1: St. Tebet 2 → Rusun Karet Tengsin (30 halte) · Setiap hari | Arah 2: Rusun Karet Tengsin → St. Tebet 2 (32 halte) · Setiap hari
+JAK.49 | Lebak Bulus - Cipulir | Arah 1: Jln. Lebak Bulus Raya → Ps. Sayur Cipulir (56 halte) · Setiap hari | Arah 2: Ps. Sayur Cipulir → Jln. Lebak Bulus Raya (65 halte) · Setiap hari
+JAK.50 | Kalideres - Puri Kembangan | Arah 1: Kalideres 1 → Puri Kembangan (86 halte) · Setiap hari | Arah 2: Puri Kembangan → Kalideres 1 (64 halte) · Setiap hari
+JAK.51 | Taman Kota - Budi Luhur | Arah 1: Ps. Jabon Meruya → Perum Taman Kota 2 (69 halte) · Setiap hari | Arah 2: Perum Taman Kota 2 → Ps. Jabon Meruya (34 halte) · Setiap hari
+JAK.52 | Kalideres - Muara Angke | Arah 1: Kalideres 1 → Term. Muara Angke 2 (29 halte) · Setiap hari | Arah 2: Term. Muara Angke 2 → Kalideres 1 (41 halte) · Setiap hari
+JAK.53 | Grogol - Pos Pengumben via Slipi | Arah 1: Term. Grogol → Pos Pengumben 1 (83 halte) · Setiap hari | Arah 2: Pos Pengumben 1 → Term. Grogol (71 halte) · Setiap hari
+JAK.54 | Grogol - Benhil | Arah 1: Term. Grogol → Pospol Bendungan Hilir (43 halte) · Setiap hari | Arah 2: Pospol Bendungan Hilir → Term. Grogol (41 halte) · Setiap hari
+JAK.56 | Pesing - Srengseng | Arah 1: Depo Transjakarta Pesing → Hutan Kota Srengseng (61 halte) · Setiap hari | Arah 2: Hutan Kota Srengseng → Depo Transjakarta Pesing (51 halte) · Setiap hari
+JAK.58 | Cilincing - Rusun Padat Karya | Arah 1: Jln. Lingkar Islamic Centre → Rusun Padat Karya (59 halte) · Setiap hari | Arah 2: Rusun Padat Karya → Jln. Lingkar Islamic Centre (58 halte) · Setiap hari
+JAK.59 | Rawamangun - Rawa Sengon | Arah 1: Rawa Sengon → Term. Rawamangun (32 halte) · Setiap hari | Arah 2: Term. Rawamangun → Rawa Sengon (37 halte) · Setiap hari
+JAK.60 | Kelapa Gading - Rusun Kemayoran | Arah 1: Simpang Kepu Arteri Kelapa Gading → Kemayoran Landas Pacu Timur 2 (53 halte) · Setiap hari | Arah 2: Kemayoran Landas Pacu Timur 2 → Simpang Kepu Arteri Kelapa Gading (46 halte) · Setiap hari
+JAK.61 | Cempaka Putih - Pulo Gadung via Kelapa Gading | Arah 1: Pulo Gadung 5 → Ruko Mega Grosir Cempaka Mas (48 halte) · Setiap hari | Arah 2: Ruko Mega Grosir Cempaka Mas → Pulo Gadung 5 (48 halte) · Setiap hari
+JAK.64 | Lenteng Agung - Aseli | Arah 1: Jln. Aselih → Sbr. Panti Asuhan Desa Putra (25 halte) · Setiap hari | Arah 2: Sbr. Panti Asuhan Desa Putra → Jln. Aselih (40 halte) · Setiap hari
+JAK.71 | Kampung Rambutan - Pinang Ranti | Arah 1: Term. Kampung Rambutan → Term. Pinang Ranti (23 halte) · Setiap hari | Arah 2: Term. Pinang Ranti → Term. Kampung Rambutan (21 halte) · Setiap hari
+JAK.72 | Kampung Rambutan - Pasar Rebo via Poncol | Arah 1: Term. Kampung Rambutan → Jln. Pule Ciracas (62 halte) · Setiap hari | Arah 2: Jln. Pule Ciracas → Term. Kampung Rambutan (31 halte) · Setiap hari
+JAK.73 | Pasar Rebo - St. LRT Harjamukti via Jln. Kiwi | Arah 1: Akses Bawah Flyover Raya Bogor → Sbr. Jln. Cibubur Indah V (55 halte) · Setiap hari | Arah 2: Sbr. Jln. Cibubur Indah V → Akses Bawah Flyover Raya Bogor (32 halte) · Setiap hari
+JAK.74 | Terminal Rawamangun - Cipinang Muara | Arah 1: Sbr. Dirjen Anggaran → Term. Rawamangun (22 halte) · Setiap hari | Arah 2: Term. Rawamangun → Sbr. Dirjen Anggaran (22 halte) · Setiap hari
+JAK.75 | Cililitan - Kampung Pulo | Arah 1: Kolam Renang Halim → RPTRA Kampung Pulo Asri (32 halte) · Setiap hari | Arah 2: RPTRA Kampung Pulo Asri → Kolam Renang Halim (31 halte) · Setiap hari
+JAK.76 | Jln. Industri Raya - Perintis Kemerdekaan | Arah 1: Gereja Reformed Injili Indonesia → ASMI 2 (31 halte) · Setiap hari | Arah 2: ASMI 2 → Gereja Reformed Injili Indonesia (33 halte) · Setiap hari
+JAK.77 | Tanjung Priok - Jembatan Item | Arah 1: Pompa Tekan Sunter → Term. Tj. Priok 1 (52 halte) · Setiap hari | Arah 2: Term. Tj. Priok 1 → Pompa Tekan Sunter (46 halte) · Setiap hari
+JAK.78A | Benda - Cengkareng Timur | Arah 1: Cengkareng Business Center → Simpang Kapuk Kamal (26 halte) · Setiap hari | Arah 2: Simpang Kapuk Kamal → Cengkareng Business Center (24 halte) · Setiap hari
+JAK.78B | Jembatan Tiga - Teluk Gong | Arah 1: Jembatan Tiga 1 → Sbr. Jln. 21 Teluk Gong (12 halte) · Setiap hari | Arah 2: Sbr. Jln. 21 Teluk Gong → Jembatan Tiga 1 (42 halte) · Setiap hari
+JAK.79 | Cengkareng - Tubagus Angke | Arah 1: Term. Rawa Buaya → Jembatan Genit 1 (29 halte) · Setiap hari | Arah 2: Jembatan Genit 1 → Term. Rawa Buaya (34 halte) · Setiap hari
+JAK.80 | Rawa Buaya - Rawa Kompeni | Arah 1: Term. Rawa Buaya → Simpang Rawa Kompeni Raya Prancis (52 halte) · Setiap hari | Arah 2: Simpang Rawa Kompeni Raya Prancis → Term. Rawa Buaya (41 halte) · Setiap hari
+JAK.84 | Terminal Kampung Melayu - Kapin Raya | Arah 1: Term. Kampung Melayu 2 → Billy Moon (35 halte) · Setiap hari | Arah 2: Billy Moon → Term. Kampung Melayu 2 (36 halte) · Setiap hari
+JAK.85 | Bintara - Cipinang Indah | Arah 1: Jln. Bintara IV → CPI Belakang 1 (46 halte) · Setiap hari | Arah 2: CPI Belakang 1 → Jln. Bintara IV (42 halte) · Setiap hari
+JAK.86 | Term. Rawamangun - Term. Manggarai | Arah 1: Term. Rawamangun → St. Manggarai (33 halte) · Setiap hari | Arah 2: St. Manggarai → Term. Rawamangun (38 halte) · Setiap hari
+JAK.87 | Terminal Tanjung Priok - Terminal Rawamangun | Arah 1: Term. Tj. Priok 1 → Term. Rawamangun (55 halte) · Setiap hari | Arah 2: Term. Rawamangun → Term. Tj. Priok 1 (64 halte) · Setiap hari
+JAK.88 | Terminal Tanjung Priok - Ancol Barat | Arah 1: Term. Tj. Priok 1 → Jln. Ancol Barat 6 (38 halte) · Setiap hari | Arah 2: Jln. Ancol Barat 6 → Term. Tj. Priok 1 (31 halte) · Setiap hari
+JAK.89 | Terminal Tanjung Priok - Taman Kota Intan | Arah 1: Term. Tj. Priok 1 → Taman Kota Intan (33 halte) · Setiap hari | Arah 2: Taman Kota Intan → Term. Tj. Priok 1 (24 halte) · Setiap hari
+JAK.90 | Terminal Tanjung Priok - Rusun Kemayoran | Arah 1: Term. Tj. Priok 1 → Rusun Kemayoran (34 halte) · Setiap hari | Arah 2: Rusun Kemayoran → Term. Tj. Priok 1 (40 halte) · Setiap hari
+JAK.93 | Jeruk Purut - Kebayoran Lama | Arah 1: SMPN 56 Jakarta → St. Kebayoran 2 (50 halte) · Setiap hari | Arah 2: St. Kebayoran 2 → SMPN 56 Jakarta (44 halte) · Setiap hari
+JAK.95 | Term. Lebak Bulus - Term. Pasar Minggu | Arah 1: Term. Pasar Minggu → Simpang Ps. Jumat (44 halte) · Setiap hari | Arah 2: Simpang Ps. Jumat → Term. Pasar Minggu (44 halte) · Setiap hari
+JAK.98 | Pasar Rebo - Munjul | Arah 1: Putaran Pasar Rebo → Residence 8 Munjul (47 halte) · Setiap hari | Arah 2: Residence 8 Munjul → Putaran Pasar Rebo (34 halte) · Setiap hari
+JAK.99 | Term. Pulo Gadung - Lampiri | Arah 1: Pulo Gadung 5 → Jln. Inspeksi Kalimalang Lampiri (36 halte) · Setiap hari | Arah 2: Jln. Inspeksi Kalimalang Lampiri → Pulo Gadung 5 (31 halte) · Setiap hari
+
+[Transjabodetabek] 18 rute
+B11 | Bekasi Barat - Cawang | Arah 1: Summarecon Bekasi → BNN 2 (8 halte) · Setiap hari | Arah 2: BNN 2 → Summarecon Bekasi (6 halte) · Setiap hari
+B21 | Bekasi Timur - Cawang | Arah 1: Bulak Kapal 3 → BNN 2 (10 halte) · Setiap hari | Arah 2: BNN 2 → Bulak Kapal 3 (17 halte) · Setiap hari
+B25 | Bekasi - Dukuh Atas | Arah 1: Terminal Bekasi → Galunggung (26 halte) · Setiap hari | Arah 2: Galunggung → Terminal Bekasi (23 halte) · Setiap hari
+B41 | Vida Bekasi - Cawang Sentral via Jatiasih | Arah 1: Sbr. Marketing Office Vida → Cawang Sentral (6 halte) · Setiap hari | Arah 2: Cawang Sentral → Sbr. Marketing Office Vida (6 halte) · Setiap hari
+B51 | Cikarang - Cawang | Arah 1: Hollywood Junction → Cawang Sentral 1 (9 halte) · Setiap hari | Arah 2: Cawang Sentral 2 → Hollywood Junction (8 halte) · Setiap hari
+D11 | Depok - Cawang Sentral via Cibubur | Arah 1: Term. Depok Baru → Cawang Sentral 2 (14 halte) · Setiap hari | Arah 2: Cawang Sentral 1 → Term. Depok Baru (14 halte) · Setiap hari
+D21 | Universitas Indonesia - Lebak Bulus | Arah 1: Univ. Indonesia → St. MRT Lebak Bulus (31 halte) · Setiap hari | Arah 2: St. MRT Lebak Bulus → Univ. Indonesia (41 halte) · Setiap hari
+D41 | Sawangan - Lebak Bulus via Tol Desari | Arah 1: Term. Sawangan → Lebak Bulus (11 halte) · Setiap hari | Arah 2: Lebak Bulus → Term. Sawangan (14 halte) · Setiap hari
+P11 | Bogor - Blok M | Arah 1: Botani Square → Blok M Jalur 4 (12 halte) · Setiap hari | Arah 2: Blok M Jalur 4 → Botani Square (10 halte) · Setiap hari
+S11 | BSD - Jelambar | Arah 1: Serpong BSD → Jelambar 2 (27 halte) · Setiap hari | Arah 2: Jelambar 2 → Serpong BSD (26 halte) · Setiap hari
+S21 | Ciputat - CSW | Arah 1: M Bloc → Pool BMP Ciputat (32 halte) · Setiap hari | Arah 2: Pool BMP Ciputat → M Bloc (37 halte) · Setiap hari
+S22 | Ciputat - Kampung Rambutan | Arah 1: Pool BMP Ciputat → Kampung Rambutan 1 (25 halte) · Setiap hari | Arah 2: Kampung Rambutan 1 → Pool BMP Ciputat (22 halte) · Setiap hari
+S61 | Alam Sutera - Blok M | Arah 1: Flavor Bliss → Blok M Jalur 4 (15 halte) · Setiap hari | Arah 2: Blok M Jalur 4 → Flavor Bliss (19 halte) · Setiap hari
+SH1 | Kalideres - Perkantoran Soekarno-Hatta | Arah 1: Kalideres 1 → Perkantoran Soekarno-Hatta (23 halte) · Setiap hari | Arah 2: Perkantoran Soekarno-Hatta → Kalideres 1 (24 halte) · Setiap hari
+SH2 | Blok M - Bandara Soekarno-Hatta | Arah 1: Blok M Jalur 6 → Perkantoran Soekarno-Hatta (13 halte) · Setiap hari | Arah 2: Perkantoran Soekarno-Hatta → Blok M Jalur 6 (13 halte) · Setiap hari
+T11 | Poris Plawad - Petamburan | Arah 1: Term. Poris Plawad → Akses Bawah Flyover Slipi (23 halte) · Setiap hari | Arah 2: Akses Bawah Flyover Slipi → Term. Poris Plawad (21 halte) · Setiap hari
+T12 | Poris Plawad - Juanda | Arah 1: Term. Poris Plawad → Juanda Istiqlal (22 halte) · Setiap hari | Arah 2: Juanda Istiqlal → Term. Poris Plawad (18 halte) · Setiap hari
+T31 | PIK 2 - Blok M | Arah 1: Shelter PIK 2 → Blok M Jalur 4 (20 halte) · Setiap hari | Arah 2: Blok M Jalur 4 → Shelter PIK 2 (15 halte) · Setiap hari
+
+[Rusun] 14 rute
+2F | Rusun Cakung Barat - Pulo Gadung | Arah 1: Rusun Cakung Barat Albo → Term. Pulo Gadung (23 halte) · Setiap hari | Arah 2: Term. Pulo Gadung → Rusun Cakung Barat Albo (23 halte) · Setiap hari
+2H | Rusun Jati Rawasari - Senen | Arah 1: Rusun Jati Rawasari → RSPAD 1 (9 halte) · Setiap hari | Arah 2: RSPAD 1 → Rusun Jati Rawasari (16 halte) · Setiap hari
+3A | Rusun Pesakih - Kalideres | Arah 1: Rusun Pesakih → Kalideres 1 (7 halte) · Setiap hari | Arah 2: Kalideres 1 → Rusun Pesakih (8 halte) · Setiap hari
+3B | Rusun Flamboyan - Cengkareng | Arah 1: Rusun Flamboyan → Ramayana Cengkareng (16 halte) · Setiap hari | Arah 2: Ramayana Cengkareng → Rusun Flamboyan (9 halte) · Setiap hari
+3C | Rusun Kapuk Muara - Rusun Tambora | Arah 1: Rusun Kapuk Muara → Rusun Tambora (17 halte) · Setiap hari | Arah 2: Rusun Tambora → Rusun Kapuk Muara (21 halte) · Setiap hari
+4E | Rusun Jatinegara Kaum - Pulo Gadung | Arah 1: Rusun Jatinegara Kaum → Term. Pulo Gadung (18 halte) · Setiap hari | Arah 2: Term. Pulo Gadung → Rusun Jatinegara Kaum (16 halte) · Setiap hari
+10B | Rusun Cipinang Besar Selatan - Halim | Arah 1: Rusun Cipinang Besar Selatan → Penas Kalimalang 2 (4 halte) · Setiap hari | Arah 2: Penas Kalimalang 2 → Rusun Cipinang Besar Selatan (6 halte) · Setiap hari
+11B | Rusun Rawa Bebek - Penggilingan | Arah 1: Rusun Rawa Bebek → Penggilingan 1 (12 halte) · Setiap hari | Arah 2: Penggilingan 1 → Rusun Rawa Bebek (10 halte) · Setiap hari
+11C | Rusun Pulo Gebang - Penggilingan | Arah 1: Rusun Pulo Gebang → Penggilingan 1 (13 halte) · Setiap hari | Arah 2: Penggilingan 1 → Rusun Pulo Gebang (8 halte) · Setiap hari
+11M | Rusun Rawa Bebek - Bukit Duri | Arah 1: Rusun Rawa Bebek → Masjid Attahiriyah (22 halte) · Setiap hari | Arah 2: Masjid Attahiriyah → Rusun Rawa Bebek (24 halte) · Setiap hari
+11P | Rusun Pondok Bambu - Walikota Jakarta Timur | Arah 1: Rusun Pondok Bambu → Walikota Jakarta Timur 1 (24 halte) · Setiap hari | Arah 2: Walikota Jakarta Timur 1 → Rusun Pondok Bambu (26 halte) · Setiap hari
+11R | Rusun Cakung KM 2 - Penggilingan via Rusun PIK | Arah 1: Rusun Cakung Km2 → Penggilingan (26 halte) · Setiap hari | Arah 2: Penggilingan → Rusun Cakung Km2 (23 halte) · Setiap hari
+12C | Rusun Waduk Pluit - Rusun Penjaringan | Arah 1: Rusun Waduk Pluit → Rusun Penjaringan (9 halte) · Setiap hari | Arah 2: Rusun Penjaringan → Rusun Waduk Pluit (9 halte) · Setiap hari
+12F | Rusun Marunda - Rusun Waduk Pluit | Arah 1: Rusun Marunda → Rusun Waduk Pluit (42 halte) · Setiap hari | Arah 2: Rusun Waduk Pluit → Rusun Marunda (35 halte) · Setiap hari
+
+[Royaltrans] 10 rute
+1K | Cibubur Junction - Blok M | Arah 1: Cibubur Junction → Blok M Jalur 6 (8 halte) · Hari kerja (Senin-Jumat) | Arah 2: Blok M Jalur 6 → Cibubur Junction (10 halte) · Hari kerja (Senin-Jumat)
+1T | Cibubur - Balai Kota | Arah 1: Cibubur Junction → Balai Kota 1 (16 halte) · Hari kerja (Senin-Jumat) | Arah 2: Balai Kota 1 → Cibubur Junction (12 halte) · Hari kerja (Senin-Jumat)
+6P | Cibubur - Kuningan | Arah 1: Cibubur Junction → Setiabudi Utara 2 (14 halte) · Hari kerja (Senin-Jumat) | Arah 2: Setiabudi Integritas 1 → Cibubur Junction (17 halte) · Hari kerja (Senin-Jumat)
+B13 | Summarecon Bekasi - Blok M | Arah 1: Summarecon Bekasi → Blok M Jalur 6 (8 halte) · Hari kerja (Senin-Jumat) | Arah 2: Blok M Jalur 6 → Bandar Djakarta Bekasi (11 halte) · Hari kerja (Senin-Jumat)
+B14 | Bekasi Barat - Kuningan | Arah 1: Summarecon Bekasi → Menara Duta (11 halte) · Hari kerja (Senin-Jumat) | Arah 2: Setiabudi Integritas 1 → Summarecon Bekasi (18 halte) · Hari kerja (Senin-Jumat)
+D31 | Cinere - Kuningan | Arah 1: Setiabudi Integritas 1 → South City Cinere (22 halte) · Hari kerja (Senin-Jumat) | Arah 2: South City Cinere → Menara Duta (13 halte) · Hari kerja (Senin-Jumat)
+D32 | Cinere - Bundaran Senayan | Arah 1: South City Cinere → Summitmas (12 halte) · Hari kerja (Senin-Jumat) | Arah 2: Bundaran Senayan 2 → South City Cinere (7 halte) · Hari kerja (Senin-Jumat)
+S12 | Term. BSD - Fatmawati | Arah 1: Term. BSD → St. MRT Fatmawati (2 halte) · Hari kerja (Senin-Jumat) | Arah 2: St. MRT Fatmawati → Term. BSD (3 halte) · Hari kerja (Senin-Jumat)
+S14 | Summarecon Serpong - Lebak Bulus | Arah 1: Scientia Square Park → St. MRT Lebak Bulus (4 halte) · Hari kerja (Senin-Jumat) | Arah 2: St. MRT Lebak Bulus → Scientia Square Park (9 halte) · Hari kerja (Senin-Jumat)
+S31 | Bintaro - Fatmawati | Arah 1: Bintaro Xchange → St. MRT Fatmawati (2 halte) · Hari kerja (Senin-Jumat) | Arah 2: St. MRT Fatmawati → Bintaro Xchange (3 halte) · Hari kerja (Senin-Jumat)
+
+[Bus Wisata] 3 rute
+BW1 | Sejarah Jakarta | Arah 1: Juanda Istiqlal → Juanda Istiqlal (4 halte) · Setiap hari
+BW2 | Monas Explorer | Arah 1: IRTI → IRTI (11 halte) · Setiap hari
+BW4 | Pencakar Langit | Arah 1: IRTI → IRTI (19 halte) · Setiap hari
